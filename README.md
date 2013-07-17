@@ -1,1 +1,1 @@
-"VB6 - Proyecto de CONTABILIDAD5_V2 - TextilPCTx" 
+"VB6 - Proyecto de CONTABILIDAD_TEXTIL - HV_FullStack" 
